@@ -1,3 +1,4 @@
+# Revision note: header comment only — entry line and logic untouched.
 """The Microwave's Best Excuse — make.fun entry.
 
 Writes one line (at most 280 characters) to /output/entry.txt: the excuse
